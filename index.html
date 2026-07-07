@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>SirTros Pokémon Card Creator</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:'Arial',sans-serif;
+    background:
+    linear-gradient(135deg,#ffde00,#ff7b00,#7b2cff);
+    min-height:100vh;
+    padding:30px;
+}
+
+.card{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    border-radius:30px;
+    padding:30px;
+    box-shadow:0 15px 40px #0006;
+}
+
+.logo{
+    text-align:center;
+    font-size:38px;
+    font-weight:bold;
+    color:#ff9900;
+    text-shadow:2px 2px #333;
+}
+
+.subtitle{
+    text-align:center;
+    color:#555;
+    margin-bottom:30px;
+}
+
+
+.box{
+    background:#f7f7f7;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:20px;
+    border:3px solid #eee;
+}
+
+
+.box h2{
+    margin-top:0;
+    color:#333;
+}
+
+
+input, textarea, select{
+
+    width:100%;
+    padding:14px;
+    margin:8px 0;
+
+    border-radius:15px;
+    border:2px solid #ddd;
+
+    font-size:16px;
+
+}
+
+
+textarea{
+    height:120px;
+    resize:none;
+}
+
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    outline:none;
+    border-color:#ffb300;
+
+}
+
+
+.attack{
+
+    background:#fff2cc;
+    padding:15px;
+    border-radius:15px;
+    margin-top:15px;
+
+}
+
+
+button{
+
+    width:100%;
+    padding:18px;
+
+    border:none;
+    border-radius:20px;
+
+    background:
+    linear-gradient(90deg,#ffd000,#ff8c00);
+
+    font-size:22px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+
+button:hover{
+
+    transform:scale(1.02);
+
+}
+
+
+.note{
+
+text-align:center;
+font-size:14px;
+color:#666;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+
+<div class="logo">
+⚡ SirTros Pokémon Card Creator ⚡
+</div>
+
+
+<p class="subtitle">
+Vytvoř si vlastní Pokémon kartu! Hotovo do 24 hodin.
+</p>
+
+
+
+<form action="https://formspree.io/f/mdarvopj"
+method="POST"
+enctype="multipart/form-data">
+
+
+
+<div class="box">
+
+<h2>👤 Kontakt</h2>
+
+<input 
+name="Jméno a příjmení"
+placeholder="Jméno a příjmení"
+required>
+
+
+<input 
+name="Email"
+type="email"
+placeholder="Email"
+required>
+
+
+<input
+name="Telefon"
+placeholder="Telefon">
+
+</div>
+
+
+
+
+<div class="box">
+
+<h2>🐉 Pokémon</h2>
+
+
+<input
+name="Pokémon"
+placeholder="Jméno Pokémona">
+
+
+<label>
+📷 Nahraj obrázek:
+</label>
+
+<input
+type="file"
+name="Obrázek"
+accept="image/*">
+
+
+</div>
+
+
+
+
+
+<div class="box">
+
+<h2>❤️ Statistiky</h2>
+
+
+<input
+name="HP"
+placeholder="HP (např. 150)">
+
+
+<select name="Stage">
+
+<option>Basic</option>
+<option>Stage 1</option>
+<option>Stage 2</option>
+<option>EX</option>
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="box">
+
+<h2>⚔️ Útoky</h2>
+
+
+<div class="attack">
+
+<h3>Útok 1</h3>
+
+<input
+name="Damage 1"
+placeholder="Damage">
+
+
+<input
+name="Energie 1"
+placeholder="Energie (🔥⚡💧...)">
+
+</div>
+
+
+
+<div class="attack">
+
+<h3>Útok 2</h3>
+
+<input
+name="Damage 2"
+placeholder="Damage">
+
+
+<input
+name="Energie 2"
+placeholder="Energie (🔥⚡💧...)">
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="box">
+
+<h2>✨ Ability</h2>
+
+
+<textarea
+name="Ability"
+placeholder="Popis schopnosti">
+</textarea>
+
+
+</div>
+
+
+
+
+
+<div class="box">
+
+<h2>🎨 Ilustrace a styl</h2>
+
+
+<input
+name="Ilustrátor"
+placeholder="Jméno ilustrátora">
+
+
+<textarea
+name="Poznámky"
+placeholder="Jak má karta vypadat? Barvy, efekty, styl...">
+</textarea>
+
+
+</div>
+
+
+
+
+
+<button>
+🚀 Odeslat objednávku
+</button>
+
+
+
+<p class="note">
+Po odeslání dostane SirTros objednávku emailem.
+</p>
+
+
+</form>
+
+
+</div>
+
+
+</body>
+</html>
